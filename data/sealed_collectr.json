@@ -72,8 +72,8 @@
     "source": "collectr"
   },
   "sealed::Kingdoms of Intrigue Booster Box Case": {
-    "usd": 6000.0,
-    "eur": 4500.0,
+    "usd": 5996.5,
+    "eur": 4497.38,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_485834.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
@@ -131,6 +131,12 @@
     "image_url": "https://public.getcollectr.com/public-assets/products/product_593447.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
+  "sealed::Romance Dawn Booster Box (Wave 1 - Blue Bottom)": {
+    "usd": 3443.69,
+    "eur": 2582.77,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_450086.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
   "sealed::Extra Booster: One Piece Heroines Edition Box Case": {
     "usd": 3406.18,
     "eur": 2554.63,
@@ -144,15 +150,9 @@
     "source": "collectr"
   },
   "sealed::The World's Strongest Warriors Booster Box Case": {
-    "usd": 3360.83,
-    "eur": 2520.62,
+    "usd": 3311.2,
+    "eur": 2483.4,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_704754.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
-  "sealed::Romance Dawn Booster Box (Wave 1 - Blue Bottom)": {
-    "usd": 3310.74,
-    "eur": 2483.05,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_450086.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
   "sealed::Gift Collection 2023 Display": {
@@ -174,8 +174,8 @@
     "source": "collectr"
   },
   "sealed::Legacy of the Master Booster Box Case": {
-    "usd": 2939.24,
-    "eur": 2204.43,
+    "usd": 2941.57,
+    "eur": 2206.18,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_628347.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   }
