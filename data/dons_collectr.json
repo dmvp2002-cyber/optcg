@@ -36,8 +36,8 @@
     "source": "collectr"
   },
   "don::Monkey.D.Luffy (Red Bull Double Don!!)": {
-    "usd": 442.52,
-    "eur": 331.89,
+    "usd": 429.6,
+    "eur": 322.2,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_681872.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
@@ -137,15 +137,9 @@
     "image_url": "https://public.getcollectr.com/public-assets/products/product_655118.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
-  "don::Special DON!! Set Vol. 1-3 [Set of 3]": {
-    "usd": 173.93,
-    "eur": 130.45,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_620144.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
   "don::DON!! Card (Rosinante) (Gold)": {
-    "usd": 172.42,
-    "eur": 129.31,
+    "usd": 173.71,
+    "eur": 130.28,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_587191.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
@@ -153,6 +147,12 @@
     "usd": 171.59,
     "eur": 128.69,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_655124.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
+  "don::Special DON!! Set Vol. 1-3 [Set of 3]": {
+    "usd": 170.16,
+    "eur": 127.62,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_620144.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
   "don::DON!! Card (Enel) (Gold)": {
