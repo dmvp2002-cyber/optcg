@@ -101,21 +101,21 @@
     "image_url": "https://public.getcollectr.com/public-assets/products/product_628353.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
-  "sealed::Paramount War Booster Box Case": {
-    "usd": 4624.4,
-    "eur": 3468.3,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_455867.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
   "sealed::Wings of the Captain Booster Box Case": {
     "usd": 4438.42,
     "eur": 3328.82,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_515081.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
+  "sealed::Paramount War Booster Box Case": {
+    "usd": 4065.16,
+    "eur": 3048.87,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_455867.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
   "sealed::Premium Booster Vol. 2 - Booster Box Case": {
-    "usd": 3626.59,
-    "eur": 2719.94,
+    "usd": 3649.92,
+    "eur": 2737.44,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_628453.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
@@ -138,8 +138,8 @@
     "source": "collectr"
   },
   "sealed::The World's Strongest Warriors Booster Box Case": {
-    "usd": 3257.33,
-    "eur": 2443.0,
+    "usd": 3259.9,
+    "eur": 2444.93,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_704754.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
@@ -167,16 +167,16 @@
     "image_url": "https://public.getcollectr.com/public-assets/products/product_657219.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
-  "sealed::Romance Dawn Booster Box (Wave 1 - Blue Bottom)": {
-    "usd": 2992.87,
-    "eur": 2244.65,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_450086.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
   "sealed::Legacy of the Master Booster Box Case": {
     "usd": 2941.57,
     "eur": 2206.18,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_628347.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
+  "sealed::Adventure on Kami's Island Booster Box Case": {
+    "usd": 2914.83,
+    "eur": 2186.12,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_682058.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   }
 }
