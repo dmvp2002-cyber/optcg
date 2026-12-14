@@ -114,21 +114,21 @@
     "source": "collectr"
   },
   "don::DON!! Card (Perona) (Gold)": {
-    "usd": 205.5,
-    "eur": 154.12,
+    "usd": 205.81,
+    "eur": 154.36,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_586886.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
+  "don::DON!! Card (Chopper) (Gold)": {
+    "usd": 183.76,
+    "eur": 137.82,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_655914.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
   "don::DON!! Card (Vivi) (Gold)": {
     "usd": 183.43,
     "eur": 137.57,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_586554.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
-  "don::DON!! Card (Chopper) (Gold)": {
-    "usd": 181.5,
-    "eur": 136.12,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_655914.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
   "don::DON!! Card (GEAR5 Luffy) (Gold)": {
@@ -162,8 +162,8 @@
     "source": "collectr"
   },
   "don::DON!! Card (Uta) (Gold)": {
-    "usd": 165.72,
-    "eur": 124.29,
+    "usd": 166.1,
+    "eur": 124.57,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_586181.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
