@@ -24,8 +24,8 @@
     "source": "collectr"
   },
   "don::DON!! Card (Zoro) (Gold)": {
-    "usd": 778.59,
-    "eur": 583.94,
+    "usd": 782.56,
+    "eur": 586.92,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_587192.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
@@ -36,14 +36,14 @@
     "source": "collectr"
   },
   "don::Monkey.D.Luffy (Red Bull Double Don!!)": {
-    "usd": 418.38,
-    "eur": 313.78,
+    "usd": 398.38,
+    "eur": 298.78,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_681872.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
   "don::DON!! Card (Trafalgar Law) (Gold)": {
-    "usd": 351.58,
-    "eur": 263.69,
+    "usd": 359.91,
+    "eur": 269.93,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_586723.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
@@ -54,8 +54,8 @@
     "source": "collectr"
   },
   "don::DON!! Card (Yamato) (Gold)": {
-    "usd": 163.32,
-    "eur": 122.49,
+    "usd": 163.67,
+    "eur": 122.75,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_586810.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
@@ -114,9 +114,15 @@
     "source": "collectr"
   },
   "don::DON!! Card (Perona) (Gold)": {
-    "usd": 206.15,
-    "eur": 154.61,
+    "usd": 206.85,
+    "eur": 155.14,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_586886.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
+  "don::DON!! Card (Vivi) (Gold)": {
+    "usd": 187.27,
+    "eur": 140.45,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_586554.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
   "don::DON!! Card (Chopper) (Gold)": {
@@ -125,34 +131,16 @@
     "image_url": "https://public.getcollectr.com/public-assets/products/product_655914.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
-  "don::DON!! Card (Vivi) (Gold)": {
-    "usd": 183.43,
-    "eur": 137.57,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_586554.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
   "don::DON!! Card (GEAR5 Luffy) (Gold)": {
     "usd": 175.23,
     "eur": 131.42,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_655118.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
-  "don::DON!! Card (Rosinante) (Gold)": {
-    "usd": 166.89,
-    "eur": 125.17,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_587191.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
   "don::DON!! Card (Uta) (Gold)": {
-    "usd": 166.1,
-    "eur": 124.57,
+    "usd": 166.53,
+    "eur": 124.9,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_586181.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
-  "don::DON!! Card (Shanks) (Gold)": {
-    "usd": 166.07,
-    "eur": 124.55,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_655124.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
   "don::Special DON!! Set Vol. 1-3 [Set of 3]": {
@@ -167,10 +155,22 @@
     "image_url": "https://public.getcollectr.com/public-assets/products/product_587705.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
+  "don::DON!! Card (Shanks) (Gold)": {
+    "usd": 164.22,
+    "eur": 123.16,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_655124.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
   "don::DON!! Card (Robin) (Gold)": {
     "usd": 159.59,
     "eur": 119.69,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_655918.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
+  "don::DON!! Card (Rosinante) (Gold)": {
+    "usd": 153.83,
+    "eur": 115.37,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_587191.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   }
 }
