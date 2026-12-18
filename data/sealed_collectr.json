@@ -18,8 +18,8 @@
     "source": "collectr"
   },
   "sealed::Awakening of the New Era Booster Box Case": {
-    "usd": 12081.22,
-    "eur": 9060.91,
+    "usd": 11366.93,
+    "eur": 8525.2,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_498735.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
@@ -113,16 +113,16 @@
     "image_url": "https://public.getcollectr.com/public-assets/products/product_455867.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
-  "sealed::Premium Booster Vol. 2 - Booster Box Case": {
-    "usd": 3649.92,
-    "eur": 2737.44,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_628453.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
   "sealed::500 Years in the Future Booster Box Case": {
     "usd": 3610.0,
     "eur": 2707.5,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_532107.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
+  "sealed::Premium Booster Vol. 2 - Booster Box Case": {
+    "usd": 3605.22,
+    "eur": 2703.91,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_628453.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
   "sealed::Devil Fruits Collection Vol. 2 Case": {
@@ -149,6 +149,12 @@
     "image_url": "https://public.getcollectr.com/public-assets/products/product_704754.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
+  "sealed::Romance Dawn Booster Box (Wave 1 - Blue Bottom)": {
+    "usd": 3084.09,
+    "eur": 2313.07,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_450086.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
   "sealed::One Piece Card Game: English Version 1st Anniversary Set": {
     "usd": 3076.77,
     "eur": 2307.58,
@@ -167,15 +173,9 @@
     "image_url": "https://public.getcollectr.com/public-assets/products/product_657219.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
-  "sealed::Romance Dawn Booster Box (Wave 1 - Blue Bottom)": {
-    "usd": 2950.56,
-    "eur": 2212.92,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_450086.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
   "sealed::Legacy of the Master Booster Box Case": {
-    "usd": 2949.88,
-    "eur": 2212.41,
+    "usd": 2947.1,
+    "eur": 2210.32,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_628347.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   }
