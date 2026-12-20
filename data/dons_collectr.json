@@ -54,8 +54,8 @@
     "source": "collectr"
   },
   "don::DON!! Card (Yamato) (Gold)": {
-    "usd": 163.67,
-    "eur": 122.75,
+    "usd": 163.32,
+    "eur": 122.49,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_586810.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
@@ -155,21 +155,21 @@
     "image_url": "https://public.getcollectr.com/public-assets/products/product_587705.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
-  "don::DON!! Card (Shanks) (Gold)": {
-    "usd": 164.22,
-    "eur": 123.16,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_655124.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
   "don::DON!! Card (Robin) (Gold)": {
     "usd": 159.59,
     "eur": 119.69,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_655918.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
+  "don::DON!! Card (Shanks) (Gold)": {
+    "usd": 157.89,
+    "eur": 118.42,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_655124.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
   "don::DON!! Card (Kaido) (Gold)": {
-    "usd": 151.4,
-    "eur": 113.55,
+    "usd": 152.13,
+    "eur": 114.1,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_586552.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   }
