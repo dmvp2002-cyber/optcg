@@ -89,16 +89,16 @@
     "image_url": "https://public.getcollectr.com/public-assets/products/product_10029394.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
+  "don::DON!! Card (Nami) (Gold)": {
+    "usd": 224.6,
+    "eur": 168.45,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_655899.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
   "don::Monkey D. Luffy DON!! [Championship 2023] (JP)": {
     "usd": 224.05,
     "eur": 168.04,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_10033545.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
-  "don::DON!! Card (Nami) (Gold)": {
-    "usd": 222.34,
-    "eur": 166.75,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_655899.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
   "don::DON!! Card (Ace) (Gold)": {
@@ -114,8 +114,8 @@
     "source": "collectr"
   },
   "don::DON!! Card (One Piece Day Dallas 2025)": {
-    "usd": 199.78,
-    "eur": 149.84,
+    "usd": 196.25,
+    "eur": 147.19,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_620097.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
@@ -137,12 +137,6 @@
     "image_url": "https://public.getcollectr.com/public-assets/products/product_620144.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
-  "don::DON!! Card (GEAR5 Luffy) (Gold)": {
-    "usd": 167.99,
-    "eur": 125.99,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_655118.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
   "don::DON!! Card (Enel) (Gold)": {
     "usd": 167.27,
     "eur": 125.45,
@@ -153,6 +147,12 @@
     "usd": 166.53,
     "eur": 124.9,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_586181.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
+  "don::DON!! Card (GEAR5 Luffy) (Gold)": {
+    "usd": 165.14,
+    "eur": 123.85,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_655118.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
   "don::DON!! Card (Robin) (Gold)": {
