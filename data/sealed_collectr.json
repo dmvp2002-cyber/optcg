@@ -120,8 +120,8 @@
     "source": "collectr"
   },
   "sealed::Premium Booster Vol. 2 - Booster Box Case": {
-    "usd": 3560.49,
-    "eur": 2670.37,
+    "usd": 3583.62,
+    "eur": 2687.72,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_628453.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
@@ -156,15 +156,9 @@
     "source": "collectr"
   },
   "sealed::The World's Strongest Warriors Booster Box Case": {
-    "usd": 3165.27,
-    "eur": 2373.95,
+    "usd": 3135.27,
+    "eur": 2351.45,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_704754.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
-  "sealed::Extra Booster: East Blue Box Case": {
-    "usd": 3141.33,
-    "eur": 2356.0,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_733409.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
   "sealed::Double Pack Set Volume 3 Display Case": {
@@ -173,8 +167,14 @@
     "image_url": "https://public.getcollectr.com/public-assets/products/product_541544.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
+  "sealed::Extra Booster: East Blue Box Case": {
+    "usd": 2998.89,
+    "eur": 2249.17,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_733409.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
   "sealed::Legacy of the Master Booster Box Case": {
-    "usd": 2947.1,
+    "usd": 2947.09,
     "eur": 2210.32,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_628347.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
