@@ -132,8 +132,8 @@
     "source": "collectr"
   },
   "sealed::Gift Collection 2023 Display": {
-    "usd": 3371.43,
-    "eur": 2528.57,
+    "usd": 3416.67,
+    "eur": 2562.5,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_493744.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
@@ -155,12 +155,6 @@
     "image_url": "https://public.getcollectr.com/public-assets/products/product_450086.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
-  "sealed::The World's Strongest Warriors Booster Box Case": {
-    "usd": 3140.83,
-    "eur": 2355.62,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_704754.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
   "sealed::Double Pack Set Volume 3 Display Case": {
     "usd": 3000.0,
     "eur": 2250.0,
@@ -168,9 +162,15 @@
     "source": "collectr"
   },
   "sealed::Extra Booster: East Blue Box Case": {
-    "usd": 2998.89,
-    "eur": 2249.17,
+    "usd": 2998.45,
+    "eur": 2248.84,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_733409.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
+  "sealed::The World's Strongest Warriors Booster Box Case": {
+    "usd": 2963.43,
+    "eur": 2222.57,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_704754.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
   "sealed::Legacy of the Master Booster Box Case": {
