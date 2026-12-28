@@ -78,8 +78,8 @@
     "source": "collectr"
   },
   "sealed::Kingdoms of Intrigue Booster Box Case": {
-    "usd": 6000.0,
-    "eur": 4500.0,
+    "usd": 5745.0,
+    "eur": 4308.75,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_485834.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
@@ -114,8 +114,8 @@
     "source": "collectr"
   },
   "sealed::500 Years in the Future Booster Box Case": {
-    "usd": 3610.0,
-    "eur": 2707.5,
+    "usd": 3675.0,
+    "eur": 2756.25,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_532107.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
@@ -129,12 +129,6 @@
     "usd": 3450.0,
     "eur": 2587.5,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_593447.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
-  "sealed::Gift Collection 2023 Display": {
-    "usd": 3416.67,
-    "eur": 2562.5,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_493744.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
   "sealed::Extra Booster: One Piece Heroines Edition Box Case": {
@@ -155,6 +149,12 @@
     "image_url": "https://public.getcollectr.com/public-assets/products/product_450086.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
+  "sealed::Gift Collection 2023 Display": {
+    "usd": 3033.33,
+    "eur": 2275.0,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_493744.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
   "sealed::Double Pack Set Volume 3 Display Case": {
     "usd": 3000.0,
     "eur": 2250.0,
@@ -162,21 +162,21 @@
     "source": "collectr"
   },
   "sealed::Extra Booster: East Blue Box Case": {
-    "usd": 2998.45,
-    "eur": 2248.84,
+    "usd": 2997.99,
+    "eur": 2248.49,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_733409.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
-  "sealed::The World's Strongest Warriors Booster Box Case": {
-    "usd": 2963.43,
-    "eur": 2222.57,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_704754.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
   "sealed::Legacy of the Master Booster Box Case": {
     "usd": 2947.09,
     "eur": 2210.32,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_628347.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
+  "sealed::The World's Strongest Warriors Booster Box Case": {
+    "usd": 2906.43,
+    "eur": 2179.82,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_704754.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   }
 }
