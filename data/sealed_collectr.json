@@ -96,8 +96,8 @@
     "source": "collectr"
   },
   "sealed::Carrying On His Will Booster Box Case": {
-    "usd": 4734.94,
-    "eur": 3551.2,
+    "usd": 4765.92,
+    "eur": 3574.44,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_628353.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
@@ -155,6 +155,12 @@
     "image_url": "https://public.getcollectr.com/public-assets/products/product_493744.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
+  "sealed::One Piece Card Game: English Version 1st Anniversary Set": {
+    "usd": 3013.41,
+    "eur": 2260.06,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_536588.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
   "sealed::Double Pack Set Volume 3 Display Case": {
     "usd": 3000.0,
     "eur": 2250.0,
@@ -162,7 +168,7 @@
     "source": "collectr"
   },
   "sealed::Extra Booster: East Blue Box Case": {
-    "usd": 2997.94,
+    "usd": 2997.93,
     "eur": 2248.45,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_733409.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
@@ -171,12 +177,6 @@
     "usd": 2947.09,
     "eur": 2210.32,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_628347.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
-  "sealed::The World's Strongest Warriors Booster Box Case": {
-    "usd": 2906.43,
-    "eur": 2179.82,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_704754.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   }
 }

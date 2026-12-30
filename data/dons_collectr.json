@@ -12,8 +12,8 @@
     "source": "collectr"
   },
   "don::DON!! Card (Championship 2024 World Final)": {
-    "usd": 3306.4,
-    "eur": 2479.8,
+    "usd": 3305.42,
+    "eur": 2479.07,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_619595.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
@@ -78,14 +78,14 @@
     "source": "collectr"
   },
   "don::DON!! Card (Donquixote Doflamingo) (Gold)": {
-    "usd": 242.37,
-    "eur": 181.78,
+    "usd": 232.81,
+    "eur": 174.61,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_587237.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
   "don::DON!! Card (Nami) (Gold)": {
-    "usd": 237.92,
-    "eur": 178.44,
+    "usd": 231.39,
+    "eur": 173.54,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_655899.png?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
@@ -113,16 +113,16 @@
     "image_url": "https://public.getcollectr.com/public-assets/products/product_586886.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
-  "don::DON!! Card (Vivi) (Gold)": {
-    "usd": 200.8,
-    "eur": 150.6,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_586554.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
   "don::DON!! Card (One Piece Day Dallas 2025)": {
     "usd": 196.25,
     "eur": 147.19,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_620097.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
+  "don::DON!! Card (Vivi) (Gold)": {
+    "usd": 195.64,
+    "eur": 146.73,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_586554.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
   "don::DON!! Card (Chopper) (Gold)": {
@@ -144,15 +144,9 @@
     "source": "collectr"
   },
   "don::DON!! Card (Enel) (Gold)": {
-    "usd": 167.27,
-    "eur": 125.45,
+    "usd": 168.18,
+    "eur": 126.14,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_587705.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
-    "source": "collectr"
-  },
-  "don::DON!! Card (GEAR5 Luffy) (Gold)": {
-    "usd": 162.09,
-    "eur": 121.57,
-    "image_url": "https://public.getcollectr.com/public-assets/products/product_655118.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
   "don::DON!! Card (Robin) (Gold)": {
@@ -161,15 +155,21 @@
     "image_url": "https://public.getcollectr.com/public-assets/products/product_655918.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
+  "don::DON!! Card (GEAR5 Luffy) (Gold)": {
+    "usd": 159.08,
+    "eur": 119.31,
+    "image_url": "https://public.getcollectr.com/public-assets/products/product_655118.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
+    "source": "collectr"
+  },
   "don::DON!! Card (Kaido) (Gold)": {
-    "usd": 154.0,
-    "eur": 115.5,
+    "usd": 153.46,
+    "eur": 115.09,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_586552.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   },
   "don::DON!! Card (Shanks) (Gold)": {
-    "usd": 151.6,
-    "eur": 113.7,
+    "usd": 148.96,
+    "eur": 111.72,
     "image_url": "https://public.getcollectr.com/public-assets/products/product_655124.jpg?optimizer=image&format=webp&width=400&quality=80&strip=metadata",
     "source": "collectr"
   }
